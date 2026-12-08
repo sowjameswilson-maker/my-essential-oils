@@ -8,7 +8,7 @@ export default function Navbar()
           <img 
             src="/NavbarLogo.jpg" 
             alt="Naturally of Course" 
-            className="h-10 md:h-12 w-auto object-contain" 
+            className="h-16 md:h-20 w-auto object-contain"
           />
         </div>
         <div className="space-x-4 md:space-x-8 text-[10px] md:text-sm font-medium text-stone-600 uppercase tracking-widest">
