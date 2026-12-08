@@ -3,7 +3,7 @@ import Link from 'next/link';
 export default function Navbar() 
 {
   return (
-    <nav className="bg-white border-b border-stone-100 py-4 md:py-6 px-4 md:px-8 flex flex-col md:flex-row justify-between items-center sticky top-0 z-50">      
+    <nav className="bg-white border-b border-stone-100 py-2 md:py-3 px-4 md:px-8 flex flex-col md:flex-row justify-between items-center sticky top-0 z-50">      
         <div className="flex items-center mb-2 md:mb-0">
           <img 
             src="/NavbarLogo.jpg" 
