@@ -6,8 +6,7 @@ export default function Navbar()
     <nav className="bg-white border-b border-stone-100 py-4 md:py-6 px-4 md:px-8 flex flex-col md:flex-row justify-between items-center sticky top-0 z-50">      
         <div className="flex items-center gap-3 mb-2 md:mb-0">
           <img 
-            src="/images/NavbarLogo.jpg" 
-        
+            src="/public/images/NavbarLogo.jpg" 
             className="h-8 w-8 md:h-10 md:w-10 object-contain" 
           />
         </div>
